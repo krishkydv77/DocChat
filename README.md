@@ -2,7 +2,7 @@
 
 DocChat lets several companies share one deployment and ask questions about their own documents. Answers are generated only from files the signed-in user is allowed to see, streamed token by token, with source filenames.
 
-
+----  
 ## Problem Statement
 
 A SaaS company wants to develop an AI-powered document chatbot for multiple enterprise clients using a **Multi-Tenant RAG (Retrieval-Augmented Generation) System**.
@@ -22,7 +22,7 @@ The system must ensure strict data isolation between different companies. For ex
 
 The system should provide secure, accurate, and context-aware responses based only on the documents that the authenticated user is authorized to access.
 
----
+---- 
 
 ![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-backend-009688?logo=fastapi&logoColor=white)
