@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DocChat</title><link rel="stylesheet" href="style.css"></head><body>
+<header><b>DocChat</b><span id="who"></span><button id="chpw" hidden>Change password</button><button id="out" hidden>Logout</button></header>
+<form id="login" class="card narrow"><h2>Sign in</h2>
+<input id="email" placeholder="Login ID" required><input id="pw" type="password" placeholder="Password" required>
+<button>Login</button><p id="err" class="error"></p><a href="#" id="forgotLink">Admin password bhool gaye?</a></form>
+<form id="forgot" class="card narrow" hidden><h2>Admin password reset</h2>
+<input id="fid" placeholder="Admin login ID" required><input id="fkey" placeholder="Recovery key" required>
+<input id="fpw" type="password" placeholder="Naya password (min 8)" minlength="8" required><button>Reset</button><p id="fmsg"></p><a href="">Back to login</a></form>
+<section id="dash" class="card wide" hidden><h3 id="dtitle">Dashboard</h3><div id="stats"></div>
+<form id="add" class="row"><input id="nname" placeholder="Naam" required minlength="2"><input id="ntitle" placeholder="Job title, jaise ML Engineer">
+<select id="nrole"></select><button>Add user</button></form><p id="cred"></p>
+<div class="scroll"><table><thead><tr><th>Naam</th><th>Login ID</th><th>Role</th><th>Status</th><th>Actions</th></tr></thead><tbody id="users"></tbody></table></div>
+<div id="access" hidden><h4 id="atitle"></h4><div id="boxes"></div><button id="save">Save access</button></div></section>
+<main id="app" hidden>
+<aside class="card"><h3>Documents</h3><ul id="docs"></ul>
+<form id="up" hidden><input id="file" type="file" accept=".pdf,.docx,.txt,.csv" required>
+<label><input id="everyone" type="checkbox"> Sab employees ko dikhe</label>
+<button>Upload</button><p id="msg"></p></form></aside>
+<section class="card"><div id="chat"></div>
+<form id="ask"><input id="q" placeholder="Apne documents se sawaal puchiye" required minlength="2"><button>Send</button></form></section>
+</main><script src="app.js"></script></body></html>

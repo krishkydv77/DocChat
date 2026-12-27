@@ -1,0 +1,1 @@
+Development guidelines: every pull request needs 2 approvals. Production deploys happen on Tuesday and Thursday.

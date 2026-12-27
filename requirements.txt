@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pymysql
+cryptography
+pyjwt
+python-dotenv
+groq
+pypdf
+python-docx
+httpx
+pytest
